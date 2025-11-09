@@ -1,0 +1,26 @@
+[package]
+name = "chat-e2e-rs"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+path = "src/main.rs"
+name = "chat-e2e-rs"
+
+[dependencies]
+rocket = { version = "0.5.1", features = ["secrets", "json"] }
+serde = { version = "1.0.217", features = ["derive"] }
+diesel = { version = "2.2.0", features = ["postgres"] }
+rocket_sync_db_pools = { version = "0.1.0", features = ["diesel_postgres_pool"] }
+bcrypt = "0.16.0"
+validator = { version = "0.19", features = ["derive"] }
+jsonwebtoken = "9.3.0"
+chrono = "0.4.39"
+dotenvy = "0.15.7"
+thiserror = "2.0.9"
+ring = "0.17.8"
+base64 = "0.22.1"
+
